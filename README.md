@@ -11,7 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://doyo.web.app"><b>▶ Open the app</b></a>
+  <a href="https://doyo.web.app"><b>▶ Open the app</b></a> ·
+  <a href="https://github.com/yejiYeo/doyo-showcase/blob/main/assets/guide-ko.mp4"><b>User guide video (Korean)</b></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yejiYeo/doyo-showcase/blob/main/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Watch the Doyo user guide video" /></a>
 </p>
 
 ---
