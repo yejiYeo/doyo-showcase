@@ -12,11 +12,11 @@
 
 <p align="center">
   <a href="https://doyo.web.app"><b>▶ 앱 열기</b></a> ·
-  <a href="https://github.com/yejiYeo/doyo-showcase/blob/main/assets/guide-ko.mp4"><b>사용 가이드 영상</b></a>
+  <a href="https://yejiyeo.github.io/doyo-showcase/assets/guide-ko.mp4"><b>사용 가이드 영상</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yejiYeo/doyo-showcase/blob/main/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Doyo 사용 가이드 영상 보기" /></a>
+  <a href="https://yejiyeo.github.io/doyo-showcase/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Doyo 사용 가이드 영상 보기" /></a>
 </p>
 
 ---
